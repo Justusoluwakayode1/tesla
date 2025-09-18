@@ -1,0 +1,46 @@
+{
+  "users": [
+    {
+      "id": "1757343033444",
+      "username": "Justus1",
+      "email": "justusoluwakayode@gmail.com",
+      "password": "$2b$10$p25PeWGLOWMOkRYxloKW.eWn79RxejR/BoE2fwsdSriIGnTJfu5pK",
+      "createdAt": "2025-09-08T14:50:33.444Z",
+      "phone": "+234 813 158 8727",
+      "country": ""
+    },
+    {
+      "id": "1757347058458",
+      "username": "justusokyle1",
+      "email": "justusokyle1@gmail.com",
+      "password": "$2b$10$TJzUJUKSOu/ZXrMA8G.OnenH6Bp6kIQ3fWQK54/zSuCg/HG81Vp6e",
+      "createdAt": "2025-09-08T15:57:38.458Z"
+    },
+    {
+      "id": "1757347654167",
+      "username": "justusoluwakayod",
+      "email": "justusoluwakayod@gmail.com",
+      "password": "$2b$10$huafAaQaYIj/LliPkGamb.6oxIq7.qOZHhoaVDOceaaGoxz3GW3uK",
+      "createdAt": "2025-09-08T16:07:34.167Z"
+    },
+    {
+      "id": "1757609362689",
+      "username": "adedotunbarnabas001",
+      "email": "adedotunbarnabas001@gmail.com",
+      "password": "$2b$10$cdACqgyKEx5jFtkoNjQGge1QkBaJfUuyWKLuv6qV5secJUwUI21tW",
+      "createdAt": "2025-09-11T16:49:22.689Z"
+    },
+    {
+      "id": "1757692229504",
+      "username": "Justus",
+      "email": "ochoasammy28@gmail.com",
+      "password": "$2b$10$HYg.Lzvn09kvYKR5mzxleOJghgDxvq.I4Q87JQxoPtYhOEaJE.yrG",
+      "createdAt": "2025-09-12T15:50:29.508Z",
+      "phone": "",
+      "country": ""
+    }
+  ],
+  "posts": [],
+  "sessions": [],
+  "orders": []
+}
